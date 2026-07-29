@@ -2,7 +2,12 @@ name: Build Digital Banking Application
 on:
   push:
     branches:
-      -main
+      - master
+      - main
+  pull_request:
+    branches:
+      - master
+      - main
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -11,9 +16,9 @@ jobs:
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
-         distribution: temurin
-         java-version: '21'
+          distribution: temurin
+          java-version: '21'
       - name: Build Project
-        run: mvn clean package
+        run: mvn -B clean package
       - name: Run Tests
         run: mvn test
