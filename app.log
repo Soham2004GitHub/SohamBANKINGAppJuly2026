@@ -1,0 +1,46 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.example:bankingapplication >-------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.1.0:run (default-cli) > test-compile @ bankingapplication >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ bankingapplication ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ bankingapplication ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ bankingapplication ---
+[INFO] skip non existing resourceDirectory C:\Users\Administrator\Downloads\bankingapplication\bankingapplication\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ bankingapplication ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.1.0:run (default-cli) < test-compile @ bankingapplication <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.1.0:run (default-cli) @ bankingapplication ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.0)
+
+2026-07-28T08:56:31.577Z  INFO 8788 --- [bankingapplication] [           main] c.e.b.BankingapplicationApplication      : Starting BankingapplicationApplication using Java 25.0.3 with PID 8788 (C:\Users\Administrator\Downloads\bankingapplication\bankingapplication\target\classes started by Administrator in C:\Users\Administrator\Downloads\bankingapplication\bankingapplication)
+2026-07-28T08:56:31.581Z  INFO 8788 --- [bankingapplication] [           main] c.e.b.BankingapplicationApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-07-28T08:56:33.616Z  INFO 8788 --- [bankingapplication] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-07-28T08:56:33.652Z  INFO 8788 --- [bankingapplication] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-28T08:56:33.653Z  INFO 8788 --- [bankingapplication] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-28T08:56:33.736Z  INFO 8788 --- [bankingapplication] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2076 ms
+2026-07-28T08:56:34.588Z  INFO 8788 --- [bankingapplication] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-07-28T08:56:34.596Z  INFO 8788 --- [bankingapplication] [           main] c.e.b.BankingapplicationApplication      : Started BankingapplicationApplication in 3.825 seconds (process running for 4.373)
+^C
